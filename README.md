@@ -6,7 +6,7 @@
 
 REWEAR helps people turn the clothes they already own into outfits they would actually wear. I took responsibility for delivering the functional MVP for our team project in the Level Up Academy Product Management module.
 
-[Try the live MVP](https://rewear-pilot.onrender.com/) · [Walkthrough](https://github.com/INDZO/REWEAR-Product-Case-Study/releases/tag/walkthrough-v2) · [Technical implementation](https://github.com/INDZO/REWEAR) · [Research](research/anonymized-research-synthesis.md) · [RICE](docs/prioritization.md) · [Pilot plan](docs/validation.md)
+[Try the live MVP](https://rewear-pilot.onrender.com/) · [Walkthrough](https://github.com/INDZO/REWEAR-Product-Case-Study/releases/tag/walkthrough-v2) · [Technical implementation (private)](https://github.com/INDZO/REWEAR/tree/portfolio-source) · [Research](research/anonymized-research-synthesis.md) · [RICE](docs/prioritization.md) · [Pilot plan](docs/validation.md)
 
 [![REWEAR walkthrough cover with the project wordmark and a synthetic outfit](assets/walkthrough.jpg)](https://github.com/INDZO/REWEAR-Product-Case-Study/releases/download/walkthrough-v2/REWEAR_Walkthrough_v2.mp4)
 
