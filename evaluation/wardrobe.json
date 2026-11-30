@@ -1,0 +1,431 @@
+[
+  {
+    "name": "Krem pleteni džemper",
+    "name_en": "Cream knit sweater",
+    "category": "top",
+    "subcategory": "sweater",
+    "primary_color": "beige",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 4,
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": true
+  },
+  {
+    "name": "Tamni džins",
+    "name_en": "Indigo straight-leg jeans",
+    "category": "bottom",
+    "subcategory": "jeans",
+    "primary_color": "navy",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 3,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Kožne čizme",
+    "name_en": "Cognac Chelsea boots",
+    "category": "footwear",
+    "subcategory": "boots",
+    "primary_color": "brown",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 4,
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": true
+  },
+  {
+    "name": "Kamel blejzer",
+    "name_en": "Camel tailored blazer",
+    "category": "outerwear",
+    "subcategory": "blazer",
+    "primary_color": "beige",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 3,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": true
+  },
+  {
+    "name": "Bela majica",
+    "name_en": "White crewneck tee",
+    "category": "top",
+    "subcategory": "tshirt",
+    "primary_color": "white",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 1,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Zelena košulja",
+    "name_en": "Sage button-up shirt",
+    "category": "top",
+    "subcategory": "shirt",
+    "primary_color": "green",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Crni duks",
+    "name_en": "Black hoodie",
+    "category": "top",
+    "subcategory": "hoodie",
+    "primary_color": "black",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 4,
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "styles": [
+      "casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Bež čino pantalone",
+    "name_en": "Sand chinos",
+    "category": "bottom",
+    "subcategory": "chinos",
+    "primary_color": "beige",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Crne pantalone",
+    "name_en": "Black tailored trousers",
+    "category": "bottom",
+    "subcategory": "trousers",
+    "primary_color": "black",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 3,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": true
+  },
+  {
+    "name": "Bele patike",
+    "name_en": "White leather sneakers",
+    "category": "footwear",
+    "subcategory": "sneakers",
+    "primary_color": "white",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Sivi vuneni kaput",
+    "name_en": "Charcoal wool coat",
+    "category": "outerwear",
+    "subcategory": "coat",
+    "primary_color": "gray",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 5,
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Maslinasta jakna",
+    "name_en": "Olive field jacket",
+    "category": "outerwear",
+    "subcategory": "jacket",
+    "primary_color": "olive",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 4,
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "styles": [
+      "casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Bordo kardigan",
+    "name_en": "Burgundy cardigan",
+    "category": "top",
+    "subcategory": "cardigan",
+    "primary_color": "burgundy",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 4,
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Platnena torba",
+    "name_en": "Canvas tote",
+    "category": "accessory",
+    "subcategory": "bag",
+    "primary_color": "beige",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 1,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Crni kožni kaiš",
+    "name_en": "Black leather belt",
+    "category": "accessory",
+    "subcategory": "belt",
+    "primary_color": "black",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 1,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Prugasta košulja",
+    "name_en": "Blue striped shirt",
+    "category": "top",
+    "subcategory": "shirt",
+    "primary_color": "blue",
+    "secondary_colors": [],
+    "pattern": "striped",
+    "warmth_level": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Tamnoplava midi suknja",
+    "name_en": "Navy midi skirt",
+    "category": "bottom",
+    "subcategory": "skirt",
+    "primary_color": "navy",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Bordo midi haljina",
+    "name_en": "Burgundy midi dress",
+    "category": "one_piece",
+    "subcategory": "dress",
+    "primary_color": "burgundy",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 3,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Braon mokasine",
+    "name_en": "Brown penny loafers",
+    "category": "footwear",
+    "subcategory": "formal_shoes",
+    "primary_color": "brown",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  },
+  {
+    "name": "Sivi pleteni šal",
+    "name_en": "Gray knit scarf",
+    "category": "accessory",
+    "subcategory": "scarf",
+    "primary_color": "gray",
+    "secondary_colors": [],
+    "pattern": "solid",
+    "warmth_level": 5,
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "styles": [
+      "casual",
+      "smart_casual",
+      "classic"
+    ],
+    "available": true,
+    "favorite": false
+  }
+]

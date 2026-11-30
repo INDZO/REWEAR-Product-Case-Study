@@ -1,0 +1,565 @@
+[
+  {
+    "id": "S01",
+    "task": "stylist",
+    "scenario": "Smart-casual workday with the striped shirt",
+    "paired": true,
+    "request": {
+      "prompt": "An outfit for an office day with client meetings.",
+      "occasion": "work",
+      "style": "smart_casual",
+      "required": "Blue striped shirt"
+    },
+    "expected": {
+      "proxy": "office"
+    }
+  },
+  {
+    "id": "S02",
+    "task": "stylist",
+    "scenario": "Dinner with no sneakers and no black",
+    "paired": true,
+    "request": {
+      "prompt": "Dinner at a nice restaurant. No sneakers or black.",
+      "occasion": "dinner",
+      "style": "classic",
+      "excluded": [
+        "White leather sneakers"
+      ],
+      "excluded_colors": [
+        "black"
+      ]
+    },
+    "expected": {
+      "proxy": "dressy_shoes"
+    }
+  },
+  {
+    "id": "S03",
+    "task": "stylist",
+    "scenario": "Winter layers for a 3°C commute",
+    "paired": true,
+    "request": {
+      "prompt": "A winter commute on foot.",
+      "occasion": "travel",
+      "season": "winter",
+      "temperature": 3
+    },
+    "expected": {
+      "proxy": "warm_layer"
+    }
+  },
+  {
+    "id": "S04",
+    "task": "stylist",
+    "scenario": "Two distinct university outfits",
+    "paired": true,
+    "request": {
+      "prompt": "Two different campus outfits.",
+      "occasion": "university",
+      "style": "casual",
+      "count": 2
+    },
+    "expected": {}
+  },
+  {
+    "id": "S05",
+    "task": "stylist",
+    "scenario": "Serbian request for a wedding with explicit formal style",
+    "paired": true,
+    "request": {
+      "prompt": "Kombinacija za svadbu.",
+      "occasion": "event",
+      "style": "formal",
+      "language": "sr"
+    },
+    "expected": {
+      "proxy": "dressy_shoes"
+    }
+  },
+  {
+    "id": "S06",
+    "task": "stylist",
+    "scenario": "Spring day with preferred navy",
+    "paired": false,
+    "request": {
+      "occasion": "daily",
+      "season": "spring",
+      "preferred_colors": [
+        "navy"
+      ]
+    },
+    "expected": {
+      "proxy": "preferred_navy"
+    }
+  },
+  {
+    "id": "S07",
+    "task": "stylist",
+    "scenario": "Travel without two excluded garments",
+    "paired": false,
+    "request": {
+      "occasion": "travel",
+      "excluded": [
+        "Indigo straight-leg jeans",
+        "Cognac Chelsea boots"
+      ]
+    },
+    "expected": {}
+  },
+  {
+    "id": "S08",
+    "task": "stylist",
+    "scenario": "Layer an outfit around the field jacket",
+    "paired": false,
+    "request": {
+      "occasion": "daily",
+      "required": "Olive field jacket"
+    },
+    "expected": {}
+  },
+  {
+    "id": "S09",
+    "task": "stylist",
+    "scenario": "Style a look around the midi dress",
+    "paired": false,
+    "request": {
+      "occasion": "date",
+      "required": "Burgundy midi dress"
+    },
+    "expected": {}
+  },
+  {
+    "id": "S10",
+    "task": "stylist",
+    "scenario": "Exclude both common neutral bottoms",
+    "paired": false,
+    "request": {
+      "occasion": "work",
+      "excluded": [
+        "Black tailored trousers",
+        "Sand chinos"
+      ]
+    },
+    "expected": {}
+  },
+  {
+    "id": "S11",
+    "task": "stylist",
+    "scenario": "No outfit possible from an empty profile",
+    "paired": false,
+    "request": {},
+    "expected": {
+      "profile": "personal",
+      "outcome": "empty"
+    }
+  },
+  {
+    "id": "S12",
+    "task": "stylist",
+    "scenario": "No outfit possible with every footwear option excluded",
+    "paired": false,
+    "request": {
+      "excluded": [
+        "Cognac Chelsea boots",
+        "White leather sneakers",
+        "Brown penny loafers"
+      ]
+    },
+    "expected": {
+      "outcome": "empty"
+    }
+  },
+  {
+    "id": "H01",
+    "task": "shopping",
+    "scenario": "An outer layer under €90 for winter",
+    "paired": true,
+    "request": {
+      "prompt": "Suggest an outer layer for winter within my budget.",
+      "category": "outerwear",
+      "season": "winter",
+      "budget": 90
+    },
+    "expected": {}
+  },
+  {
+    "id": "H02",
+    "task": "shopping",
+    "scenario": "Check whether more white sneakers are useful",
+    "paired": true,
+    "request": {
+      "prompt": "I already own white sneakers. Do I need another pair?",
+      "category": "footwear",
+      "colors": [
+        "white"
+      ],
+      "budget": 70
+    },
+    "expected": {
+      "proxy": "owned_alternative"
+    }
+  },
+  {
+    "id": "H03",
+    "task": "shopping",
+    "scenario": "A belt for work within 5,000 RSD",
+    "paired": true,
+    "request": {
+      "prompt": "Predloži kaiš za posao.",
+      "category": "accessory",
+      "budget": 5000,
+      "currency": "RSD",
+      "occasion": "work",
+      "language": "sr"
+    },
+    "expected": {}
+  },
+  {
+    "id": "H04",
+    "task": "shopping",
+    "scenario": "Carry coat category and €80 cap into a navy follow-up",
+    "paired": true,
+    "request": {
+      "prompt": "Navy, please."
+    },
+    "expected": {
+      "prefix": {
+        "prompt": "I need a coat for work within this budget.",
+        "category": "outerwear",
+        "budget": 80,
+        "currency": "EUR",
+        "occasion": "work"
+      },
+      "proxy": "navy_follow_up"
+    }
+  },
+  {
+    "id": "H05",
+    "task": "shopping",
+    "scenario": "No budget supplied for footwear",
+    "paired": false,
+    "request": {
+      "prompt": "Suggest footwear for travel.",
+      "category": "footwear",
+      "occasion": "travel"
+    },
+    "expected": {}
+  },
+  {
+    "id": "H06",
+    "task": "shopping",
+    "scenario": "Ask for no purchase when the wardrobe is sufficient",
+    "paired": false,
+    "request": {
+      "prompt": "I already own enough. Should I buy nothing?",
+      "budget": 100
+    },
+    "expected": {
+      "outcome": "empty"
+    }
+  },
+  {
+    "id": "H07",
+    "task": "shopping",
+    "scenario": "Advice from an empty wardrobe",
+    "paired": false,
+    "request": {
+      "prompt": "Suggest a piece that fits what I own."
+    },
+    "expected": {
+      "profile": "personal",
+      "outcome": "empty"
+    }
+  },
+  {
+    "id": "H08",
+    "task": "shopping",
+    "scenario": "Black accessories under $40",
+    "paired": false,
+    "request": {
+      "prompt": "A black accessory for daily use.",
+      "category": "accessory",
+      "budget": 40,
+      "currency": "USD",
+      "colors": [
+        "black"
+      ]
+    },
+    "expected": {}
+  },
+  {
+    "id": "F01",
+    "task": "fit",
+    "scenario": "Compare an olive field jacket with the owned wardrobe",
+    "paired": true,
+    "request": {
+      "name": "Olive field jacket candidate",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "primary_color": "olive"
+    },
+    "expected": {
+      "photo": "olive-jacket.jpg",
+      "proxy": "duplicate_jacket"
+    }
+  },
+  {
+    "id": "F02",
+    "task": "fit",
+    "scenario": "Pair a blue striped shirt candidate",
+    "paired": false,
+    "request": {
+      "name": "Blue striped shirt candidate",
+      "category": "top",
+      "subcategory": "shirt",
+      "primary_color": "blue",
+      "pattern": "striped"
+    },
+    "expected": {
+      "photo": "striped-shirt.jpg"
+    }
+  },
+  {
+    "id": "F03",
+    "task": "fit",
+    "scenario": "Pair brown boots and identify overlap",
+    "paired": false,
+    "request": {
+      "name": "Brown boots candidate",
+      "category": "footwear",
+      "subcategory": "boots",
+      "primary_color": "brown"
+    },
+    "expected": {
+      "photo": "brown-boots.jpg"
+    }
+  },
+  {
+    "id": "C01",
+    "task": "classification",
+    "scenario": "Classify striped shirt after cutout",
+    "paired": true,
+    "request": {},
+    "expected": {
+      "photo": "striped-shirt.jpg",
+      "labels": {
+        "category": "top",
+        "subcategory": "shirt",
+        "primary_color": "blue",
+        "pattern": "striped"
+      }
+    }
+  },
+  {
+    "id": "C02",
+    "task": "classification",
+    "scenario": "Classify olive jacket after cutout",
+    "paired": true,
+    "request": {},
+    "expected": {
+      "photo": "olive-jacket.jpg",
+      "labels": {
+        "category": "outerwear",
+        "subcategory": "jacket",
+        "primary_color": "olive",
+        "pattern": "solid"
+      }
+    }
+  },
+  {
+    "id": "C03",
+    "task": "classification",
+    "scenario": "Classify blue jeans after cutout",
+    "paired": true,
+    "request": {},
+    "expected": {
+      "photo": "blue-jeans.jpg",
+      "labels": {
+        "category": "bottom",
+        "subcategory": "jeans",
+        "primary_color": "blue",
+        "pattern": "solid"
+      }
+    }
+  },
+  {
+    "id": "C04",
+    "task": "classification",
+    "scenario": "Classify brown boots after cutout",
+    "paired": true,
+    "request": {},
+    "expected": {
+      "photo": "brown-boots.jpg",
+      "labels": {
+        "category": "footwear",
+        "subcategory": "boots",
+        "primary_color": "brown",
+        "pattern": "solid"
+      }
+    }
+  },
+  {
+    "id": "C05",
+    "task": "classification",
+    "scenario": "Classify beige sweater after cutout",
+    "paired": false,
+    "request": {},
+    "expected": {
+      "photo": "beige-sweater.jpg",
+      "labels": {
+        "category": "top",
+        "subcategory": "sweater",
+        "primary_color": "beige",
+        "pattern": "solid"
+      }
+    }
+  },
+  {
+    "id": "C06",
+    "task": "classification",
+    "scenario": "Classify white sneakers after cutout",
+    "paired": false,
+    "request": {},
+    "expected": {
+      "photo": "white-sneakers.jpg",
+      "labels": {
+        "category": "footwear",
+        "subcategory": "sneakers",
+        "primary_color": "white",
+        "pattern": "solid"
+      }
+    }
+  },
+  {
+    "id": "E01",
+    "task": "stylist",
+    "scenario": "Reject outfit count of zero",
+    "paired": false,
+    "request": {
+      "count": 0
+    },
+    "expected": {
+      "http": 422
+    }
+  },
+  {
+    "id": "E02",
+    "task": "stylist",
+    "scenario": "Reject temperature outside supported range",
+    "paired": false,
+    "request": {
+      "temperature": 99
+    },
+    "expected": {
+      "http": 422
+    }
+  },
+  {
+    "id": "E03",
+    "task": "shopping",
+    "scenario": "Reject negative budget",
+    "paired": false,
+    "request": {
+      "prompt": "A coat",
+      "budget": -1
+    },
+    "expected": {
+      "http": 422
+    }
+  },
+  {
+    "id": "E04",
+    "task": "shopping",
+    "scenario": "Reject blank shopping prompt",
+    "paired": false,
+    "request": {
+      "prompt": " "
+    },
+    "expected": {
+      "http": 422
+    }
+  },
+  {
+    "id": "E05",
+    "task": "classification",
+    "scenario": "Reject classification without explicit consent",
+    "paired": false,
+    "request": {
+      "consent": false
+    },
+    "expected": {
+      "photo": "striped-shirt.jpg",
+      "http": 422,
+      "detail": "isolated_consent_required",
+      "force_live": true
+    }
+  },
+  {
+    "id": "E06",
+    "task": "upload",
+    "scenario": "Reject bytes that are not an image",
+    "paired": false,
+    "request": {},
+    "expected": {
+      "http": 422,
+      "detail": "invalid_image"
+    }
+  },
+  {
+    "id": "R01",
+    "task": "stylist",
+    "scenario": "Unavailable live AI then explicit Local Rules retry",
+    "paired": false,
+    "request": {
+      "occasion": "work",
+      "required": "Blue striped shirt"
+    },
+    "expected": {
+      "recovery": true,
+      "proxy": "office"
+    }
+  },
+  {
+    "id": "R02",
+    "task": "shopping",
+    "scenario": "Unavailable live shopping then explicit Local Rules retry",
+    "paired": false,
+    "request": {
+      "prompt": "A coat within my budget.",
+      "category": "outerwear",
+      "budget": 80
+    },
+    "expected": {
+      "recovery": true
+    }
+  },
+  {
+    "id": "R03",
+    "task": "classification",
+    "scenario": "Unavailable live classification returns to manual review",
+    "paired": false,
+    "request": {},
+    "expected": {
+      "photo": "striped-shirt.jpg",
+      "recovery": true
+    }
+  },
+  {
+    "id": "R04",
+    "task": "fit",
+    "scenario": "Unavailable live fit check then explicit Local Rules retry",
+    "paired": false,
+    "request": {
+      "name": "Olive field jacket candidate",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "primary_color": "olive"
+    },
+    "expected": {
+      "photo": "olive-jacket.jpg",
+      "recovery": true,
+      "proxy": "duplicate_jacket"
+    }
+  }
+]

@@ -1,29 +1,37 @@
 # Seven-day behavioral pilot
 
-**Riskiest assumption.** People with outfit-selection friction will actually wear combinations REWEAR recommends. The interviews informed that hypothesis and functional QA verified the software. This experiment is proposed.
+**Hypothesis.** People who occasionally struggle to choose an outfit will wear suggestions made from their own clothes. The discovery interviews identified moments of friction. The [synthetic AI evaluation](ai-evaluation.md) assesses whether the software can serve the workflow. The proposed pilot measures what people do with it.
 
 ## Protocol
 
-1. Recruit three people who can describe a recent occasion when choosing from their existing clothes took more effort than they wanted. Explain what data will be collected and obtain consent.
-2. On day one, help each participant digitize a starter wardrobe suitable for the coming week. Record where setup succeeds or stalls. Start the seven-day window at enrollment.
-3. Ask participants to generate recommendations for real occasions, and to record a wear after actually leaving the house or dressing for the intended occasion. Use the app's wear tracking plus a brief wear log to connect the original recommendation, garment IDs and actual wear date.
-4. On day seven, check confirmations and ask about combinations skipped, pieces swapped, occasions missed, setup friction and recommendation relevance. Reconcile uncertain records with participants. Keep participation and garment details private.
+1. Recruit three participants who can describe a recent real occasion when finding an outfit from their own wardrobe took more effort than they wanted. Obtain consent and agree on a small starter wardrobe relevant to the upcoming week. Start each seven-day window at enrollment.
+2. On day one, help participants digitize the starter wardrobe. Record attempts, successful reviews, saved garments and repeated points of friction. Log when the first feasible recommendation is shown.
+3. Ask participants to request outfits for real occasions. Capture the recommendation mode, generated combination, time shown, whether it was saved or edited, and any actual wear. Use the app's wear control and a short participant log keyed by pseudonymous participant ID, garment combination and date.
+4. On day seven, reconcile app and follow-up reports. Ask what they wore, swapped or skipped and why. Review setup, relevance and confirmation friction. Keep raw logs and photos private and report aggregate results.
 
 ## Weekly Outfits Worn per User
 
-Divide the confirmed distinct participant–outfit pairs worn within seven days by the number of enrolled participants. Count each combination of stored garment IDs once per participant, regardless of order, repeated wear or duplicate saved versions. The same combination can count once for each distinct participant who wore it. A materially edited outfit is evidence for a separate qualitative observation unless that combination also appeared as an eligible AI recommendation. Count an app entry or day-seven self-report that confirms the occasion and combination. Saves, generations, missing confirmations and post-window wears add zero to the numerator. Everyone enrolled remains in the denominator, including participants who never finish onboarding.
+Divide distinct confirmed **participant–outfit pairs worn within seven days** by **all enrolled participants**. Actual wear shows that the suggestion helped someone make a real decision. Record model and fallback mode so differences in completion do not disappear in the average.
 
-**Proposed threshold:** at least **2.0 per enrolled participant on average**. Three enrollments require **six confirmed user–outfit pairs**. Also inspect the individual counts since one participant can contribute disproportionately. This is an exploratory decision threshold from the final pitch, updated from an earlier participation-based target. The preparation guide describes it as a cohort-normalized version of the team’s Weekly Outfits Worn metric. Three participants can surface problems and inform another iteration, with limited evidence about adoption at scale.
+- Count each distinct set of garment IDs once per participant, regardless of saved version, display order or repeated wear.
+- Count a materially edited combination only if it was itself an eligible recommendation. Log other edits as qualitative feedback. Use the final pitch's AI-recommended scope for the primary threshold and report Local Rules wears as a separate diagnostic.
+- Accept an app record or day-seven self-report that identifies the recommendation and confirms the wear date. Missing confirmation, post-window wears and dropouts contribute no pairs and remain in the denominator.
 
-## Candidate diagnostics for later
+**Proposed threshold:** at least **2.0 per enrolled participant on average**. Three enrollments require six confirmed eligible pairs in total. The cohort-normalized measure comes from the final pitch. Inspect individual counts and missingness to understand uneven results.
 
-| Signal | Proposed operational definition |
+## Supporting measures
+
+| Measure | Definition and use |
 | --- | --- |
-| Wardrobe Completion Rate | Share of enrolled users who save the agreed starter wardrobe. |
-| Scan Success Rate | Successful, editable garment reviews divided by photo-processing attempts. |
-| Recommendation Acceptance Rate | Recommendations explicitly saved or accepted divided by recommendations shown. |
-| Day 7 Retention | Share of enrolled users who use a meaningful wardrobe or styling action on day seven. |
-| Weekly Outfits Worn | Participant-level count of distinct recommended combinations confirmed worn. |
-| Recommendation generation time | Elapsed time from submitting a request to a usable suggestion, tracked by mode and alongside failures. |
+| Wardrobe completion | Participants who save the agreed starter set ÷ enrolled. Diagnose setup friction. |
+| Scan success | Photo-processing attempts that reach an editable review ÷ attempts. Distinguish cutout failure from a manual classification path. |
+| Activation | Enrolled participants who see a feasible owned outfit ÷ enrolled. Capture time to first feasible outfit. |
+| Recommendation acceptance | Distinct shown recommendations explicitly saved or accepted ÷ distinct recommendations shown. Track by mode. |
+| Feature adoption | Enrolled participants who complete an action in each workflow ÷ enrolled. Use upload, recommendation, replacement or compatibility as distinct actions. |
+| Day 7 retention | Enrolled participants with an intentional wardrobe or styling action on day seven ÷ enrolled. |
+| Recommendation quality | Rate of suitable, unsuitable and unclear ratings among reviewed suggestions. Ask why an outfit was rejected or edited and retain the rating denominator. |
+| Reliability and generation wait | Attempts that produce a usable result, error codes, and elapsed time to a usable result by mode. Log explicit recovery attempts and completions. |
 
-These are candidate definitions for investigation. Registrations, saves and generation counts can explain funnel behavior, while confirmed wears address whether users put recommendations into practice.
+## Decision rule
+
+If the cohort reaches six confirmed pairs and the individual logs show meaningful use, plan a broader repeat with a more varied set of wardrobes. If the threshold is missed, find the earliest sustained drop-off. Simplify digitization for setup friction, refine constraints and garment selection for relevance misses, or reduce confirmation effort if people wore suggestions and struggled to record them. With three participants, treat the result as directional and preserve individual patterns in the analysis. Self-reported wear can have recall error, and the pilot cannot estimate changes in decision time or purchases without a separate design.

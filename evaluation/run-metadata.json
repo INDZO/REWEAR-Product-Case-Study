@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-30",
+  "environment": {
+    "host": "Apple Silicon macOS, arm64",
+    "python": "3.12.5",
+    "application": "isolated loopback FastAPI and SQLite",
+    "cutout": "warmed U²-NetP using rembg",
+    "source_checkpoint": "0db6ed1"
+  },
+  "incremental_provider_charge_usd": 0,
+  "billing_basis": "existing dedicated Gemini Developer API project verified billing-disabled",
+  "token_telemetry": "not captured by the application adapter",
+  "local_daily_cap_per_lane": 15,
+  "local_rolling_minute_cap_per_lane": 4,
+  "alternate_model_retry_disabled": true,
+  "scenario_start_spacing_target_seconds": 22,
+  "lanes": {
+    "local": {
+      "requests_scored": 39,
+      "app_reserved_provider_attempts": 0,
+      "schema_validated_provider_responses": 0,
+      "provider_errors": []
+    },
+    "gemini-3.5-flash-lite": {
+      "requests_scored": 14,
+      "app_reserved_provider_attempts": 15,
+      "schema_validated_provider_responses": 14,
+      "provider_errors": [
+        {
+          "http": 503,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "gemini-3.1-flash-lite": {
+      "requests_scored": 14,
+      "app_reserved_provider_attempts": 15,
+      "schema_validated_provider_responses": 14,
+      "provider_errors": [
+        {
+          "http": 503,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    }
+  },
+  "fixture_sha256": {
+    "photos/beige-sweater.jpg": "1f4adfaf607a5b7b6b01a150a60c12a86d3c85865abbc140015081ae57a7d85d",
+    "photos/blue-jeans.jpg": "fd8d7edbe90467774dec7108f376ae881778beef0614ebb4c5b5ee58b1873d94",
+    "photos/brown-boots.jpg": "90b1667bdbc63ead3f9c902b72714d013ce6f5c92f2c1f627f987cf075f9ba00",
+    "photos/olive-jacket.jpg": "f58e9d8cf11f94fe82879ee06d5abdb21b77a0ab52db701cf9660ba9e6db67e6",
+    "photos/striped-shirt.jpg": "6c9e06a0c6070e2b20b9ace21f4db6861cb3015d17d8ec5a60c8c57f2df3a70b",
+    "photos/white-sneakers.jpg": "c312f6572b92a911b79cf6202dd9c6f792e08d85bb2c0b7581badde23bad98c3",
+    "protocol.md": "b31f3e2a6bf9d02fc19cee1892c880efa4300e1ac7cb909ea81848e4cc85e250",
+    "scenarios.json": "20399eb0472b7db89733befea93f04004813bb12cf42479ae5be5fccd93399ce",
+    "wardrobe.json": "bf9d2fedd7f802cfa2e078d90019d52bc31ac56ddd6a2883b788370ddea4ab44"
+  }
+}

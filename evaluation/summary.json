@@ -1,0 +1,282 @@
+{
+  "local": {
+    "total_scenarios_executed": 39,
+    "usable_paired": [
+      14,
+      14
+    ],
+    "http_200_paired": [
+      14,
+      14
+    ],
+    "usable_recommendations_paired": [
+      10,
+      10
+    ],
+    "latency_ms_paired": {
+      "mean": 3.9,
+      "median": 3.0,
+      "p95": 7.9,
+      "n": 14
+    },
+    "recommendation_latency_ms_paired": {
+      "mean": 4.7,
+      "median": 4.8,
+      "p95": 7.9,
+      "n": 10
+    },
+    "quality_checks_paired_usable": {
+      "response_shape": [
+        10,
+        10
+      ],
+      "hard_constraints": [
+        9,
+        9
+      ],
+      "grounding": [
+        10,
+        10
+      ],
+      "occasion_tag": [
+        5,
+        5
+      ],
+      "relevance_proxy": [
+        3,
+        7
+      ],
+      "owned_reference_coverage": [
+        4,
+        4
+      ],
+      "exact_labels": [
+        0,
+        0
+      ],
+      "manual_path": [
+        4,
+        4
+      ]
+    },
+    "classification_fields_paired_usable": {},
+    "classification_field_accuracy": [
+      0,
+      0
+    ],
+    "safe_rejection": [
+      6,
+      6
+    ],
+    "explicit_recovery": [
+      4,
+      4
+    ],
+    "manual_path_all": [
+      7,
+      7
+    ],
+    "empty_state_all": [
+      4,
+      4
+    ]
+  },
+  "gemini-3.5-flash-lite": {
+    "total_scenarios_executed": 14,
+    "usable_paired": [
+      12,
+      14
+    ],
+    "http_200_paired": [
+      13,
+      14
+    ],
+    "usable_recommendations_paired": [
+      8,
+      10
+    ],
+    "latency_ms_paired": {
+      "mean": 2017.4,
+      "median": 1921.7,
+      "p95": 3705.9,
+      "n": 14
+    },
+    "recommendation_latency_ms_paired": {
+      "mean": 2012.8,
+      "median": 1732.8,
+      "p95": 3705.9,
+      "n": 10
+    },
+    "quality_checks_paired_usable": {
+      "response_shape": [
+        12,
+        12
+      ],
+      "hard_constraints": [
+        6,
+        7
+      ],
+      "grounding": [
+        8,
+        8
+      ],
+      "occasion_tag": [
+        4,
+        4
+      ],
+      "relevance_proxy": [
+        6,
+        6
+      ],
+      "owned_reference_coverage": [
+        3,
+        3
+      ],
+      "exact_labels": [
+        4,
+        4
+      ],
+      "manual_path": [
+        0,
+        0
+      ]
+    },
+    "classification_fields_paired_usable": {
+      "category": [
+        4,
+        4
+      ],
+      "subcategory": [
+        4,
+        4
+      ],
+      "primary_color": [
+        4,
+        4
+      ],
+      "pattern": [
+        4,
+        4
+      ]
+    },
+    "classification_field_accuracy": [
+      16,
+      16
+    ],
+    "safe_rejection": [
+      0,
+      0
+    ],
+    "explicit_recovery": [
+      0,
+      0
+    ],
+    "manual_path_all": [
+      0,
+      0
+    ],
+    "empty_state_all": [
+      0,
+      0
+    ]
+  },
+  "gemini-3.1-flash-lite": {
+    "total_scenarios_executed": 14,
+    "usable_paired": [
+      12,
+      14
+    ],
+    "http_200_paired": [
+      13,
+      14
+    ],
+    "usable_recommendations_paired": [
+      8,
+      10
+    ],
+    "latency_ms_paired": {
+      "mean": 8392.7,
+      "median": 4980.0,
+      "p95": 28737.8,
+      "n": 14
+    },
+    "recommendation_latency_ms_paired": {
+      "mean": 9446.6,
+      "median": 4980.0,
+      "p95": 28737.8,
+      "n": 10
+    },
+    "quality_checks_paired_usable": {
+      "response_shape": [
+        12,
+        12
+      ],
+      "hard_constraints": [
+        6,
+        7
+      ],
+      "grounding": [
+        8,
+        8
+      ],
+      "occasion_tag": [
+        4,
+        4
+      ],
+      "relevance_proxy": [
+        5,
+        6
+      ],
+      "owned_reference_coverage": [
+        3,
+        3
+      ],
+      "exact_labels": [
+        4,
+        4
+      ],
+      "manual_path": [
+        0,
+        0
+      ]
+    },
+    "classification_fields_paired_usable": {
+      "category": [
+        4,
+        4
+      ],
+      "subcategory": [
+        4,
+        4
+      ],
+      "primary_color": [
+        4,
+        4
+      ],
+      "pattern": [
+        4,
+        4
+      ]
+    },
+    "classification_field_accuracy": [
+      16,
+      16
+    ],
+    "safe_rejection": [
+      0,
+      0
+    ],
+    "explicit_recovery": [
+      0,
+      0
+    ],
+    "manual_path_all": [
+      0,
+      0
+    ],
+    "empty_state_all": [
+      0,
+      0
+    ]
+  }
+}

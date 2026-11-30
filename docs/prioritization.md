@@ -14,20 +14,22 @@ The final pitch scored seven capabilities over a four-week scenario with 20 pote
 | Saved outfits and wear tracking | 12 | 1 | 50% | 2 | 3.00 |
 | Automated weekly outfit planning | 10 | 2 | 50% | 5 | 2.00 |
 
+![Horizontal chart of the seven RICE scores, from wardrobe digitization at 16.00 to weekly planning at 2.00](../assets/rice-ranking.png)
+
 [Download the CSV](../prioritization/rice-analysis.csv)
 
-## Reading the inputs
+## Reading the inputs and scope decisions
 
 The confidence rationale comes from the final pitch. Where the source gives no input-specific notes for reach, impact or effort, the explanations below are interpretations of the capability and ranking.
 
-| Capability | Reach and impact rationale | Confidence and effort rationale |
-| --- | --- | --- |
-| Wardrobe digitization | Expected to touch the whole cohort because wardrobe data fuels recommendations. High leverage as a workflow prerequisite. | The flow works technically. Photo processing, metadata review and persistence account for the middle effort estimate. |
-| Stylist | Most of the cohort could benefit once a wardrobe is ready. Outfit matching directly addresses the discovery signal. | Interviews surfaced matching friction. Context, structured generation and outfit validation contribute to effort. |
-| Manual outfits | A meaningful subset may want control. The convenience gain is lower because people already combine clothes independently. | Existing behavior supports the use case. Editing and saving can reuse garment and outfit data. |
-| Shopping Assistant | Relevant to a subset with purchase intent. Contextual advice could have moderate impact on those decisions. | Shopping behavior and demand for automated advice need further research. Context, dialogue and useful recommendations are added work. |
-| Purchase compatibility | A narrower need triggered by a specific item. It can influence a concrete purchase. | Limited behavioral evidence. A hypothetical photo and owned pairings add processing and integration effort. |
-| Saved outfits and wear tracking | Some users may keep successful looks. This is a supporting convenience and a way to record behavior. | Repeated logging is uncertain. It builds on existing outfit persistence. |
-| Weekly planning | A subset might plan multiple days. Scheduling could provide moderate convenience after core recommendations work. | It is still hypothetical. Scheduling and multi-day constraints introduce the largest estimated effort. |
+| Capability | User problem and reach / impact rationale | Confidence and effort rationale | Status, priority and dependencies |
+| --- | --- | --- | --- |
+| Wardrobe digitization | Users need visibility into what they own. It serves the full planning cohort and unlocks the main workflow. | Technical feasibility supports 80%. Photo processing, review and persistence account for the effort. | Implemented. First pilot priority. Depends on photo review and editable attributes. |
+| AI Stylist | Matching a complete look is a direct response to the occasion-specific friction. Most users with a starter wardrobe could benefit. | Discovery supports the problem. Context, structured generation and validation require integration. | Implemented. Second pilot priority. Depends on digitized garments and eligibility rules. |
+| Manual outfits | A subset wants more control when a suggestion misses. The gain is smaller because users already combine clothes independently. | Existing behavior supports the use case. Editing reuses garment and outfit data. | Implemented support. Depends on the wardrobe and outfit persistence. |
+| Shopping Assistant | People with purchase intent may value advice about what works with owned pieces. | The value of automated advice remains uncertain. Bounded dialogue, constraints and combinations add effort. | Implemented support. Depends on an existing wardrobe. Improve follow-up quality before making it a pilot focus. |
+| Purchase compatibility | A prospective buyer needs help with one specific garment. | Behavioral evidence is limited. It requires an item photo, reviewed attributes and a pairing workflow. | Implemented support. Depends on wardrobe context and the photo pipeline. |
+| Saved outfits and wear tracking | Reusing a good look and logging whether it was worn helps users and the experiment. | Repeated logging is uncertain. The workflow reuses outfit persistence. | Implemented support and necessary for measurement. Depends on a saved outfit or an experiment log linked to the recommendation. |
+| Weekly planning | A subset may have a recurring planning need after the single-outfit workflow proves useful. | This remains hypothetical. Scheduling and multi-day constraints drive the largest effort estimate. | Deferred. Requires evidence of repeated wear and a specific planning problem. |
 
 The 80% values are optimistic for a small qualitative sample and an unrun behavioral pilot. They are evidence judgments with no statistical interpretation. The first six capabilities exist in the prototype. Pairing the first two isolates the quickest path to testing the wearing hypothesis.
